@@ -24,7 +24,7 @@ import os from "node:os";
 const HOME = os.homedir();
 const DEFAULT_ROOTS = [
   { dir: path.join(HOME, "Downloads"), recursive: false },
-  { dir: path.join(HOME, "thaki", "rhwp"), recursive: true },
+  { dir: path.join(HOME, "rhwp"), recursive: true },
 ];
 
 const roots = process.env.FIDELITY_SCAN_ROOTS

@@ -54,7 +54,7 @@ tools/fidelity/summarize.mjs     매니페스트+측정치를 조인해 요약 �
 
 ## 3. 실문서 스크리닝
 
-`~/Downloads`(15개)와 `~/thaki/rhwp`(279개, rhwp 라이브러리 자체 테스트 코퍼스)에서 HWP/HWPX
+`~/Downloads`(15개)와 `~/rhwp`(279개, rhwp 라이브러리 자체 테스트 코퍼스)에서 HWP/HWPX
 294개를 스캔했다. **294개 중 256개는 rhwp 자신의 회귀 테스트 픽스처**다(`re-align-center-01`,
 `tac-case-001`, `table-vpos-01`, `blank-batang.hwp`, `template/empty.hwp` 류: 특정 렌더링
 버그 하나를 찌르려고 만든 합성 최소 사례이지, 실제로 유통된 문서가 아니다). 파일명 규칙이
@@ -158,7 +158,7 @@ node tools/fidelity/summarize.mjs
 
 ## 7. 한계와 다음 단계
 
-- 코퍼스가 25개로 이 저장소 안에서는 작다. `~/thaki/rhwp`가 더 늘어나거나 다른 실문서 출처가
+- 코퍼스가 25개로 이 저장소 안에서는 작다. `~/rhwp`가 더 늘어나거나 다른 실문서 출처가
   생기면 `discover.mjs`의 스캔 루트(`FIDELITY_SCAN_ROOTS`)만 넓히면 파이프라인은 그대로
   재사용된다.
 - 수식 포함 축을 실제로 채우려면 수식 컨트롤을 가진 실문서를 별도로 구해야 한다: 없는데
